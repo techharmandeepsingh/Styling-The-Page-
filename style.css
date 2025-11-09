@@ -1,0 +1,159 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: auto;
+    width: auto;
+}
+
+body{
+    background-color: white;
+}
+
+
+#fullbody{
+    background-color: rgb(242, 242, 242);
+    height: auto;
+    width: auto;
+    margin-left: 30px;
+    margin-right: 30px;
+    margin-top: 30px;
+}
+
+.li{
+    margin-left: 30px;
+}
+
+.h2{
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 20px;
+    padding-bottom: 15px;
+    color: rgb(33, 33, 70);
+}
+
+.n{
+    text-align: center;
+    background-color: rgb(120, 120, 237);
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.a{
+    text-decoration: none;
+    color: white;
+    margin: 10px;
+    font-size: small;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+.hr{
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.h21{
+    
+
+}
+
+.pag1{
+    background-color: white;
+    margin-left:3px ;
+    margin-right: 3px;
+    border-radius: 7px;
+}
+
+.h21{
+    padding-top: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 13px;
+    color: rgb(60, 43, 78);
+    padding-bottom: 8px;
+
+}
+
+.hr1{
+       border-top: 2px dashed rgba(88, 88, 111, 0.1);
+       margin-left: 13px;
+}
+
+.para1{
+    padding-top: 10px;
+    padding-left:13px ;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: x-small;
+    font-weight: 700;
+}
+
+.para2{
+    padding-left:13px ;
+    font-family: Arial, Helvetica, sans-serif;
+     font-size: x-small;
+    font-weight: 700;
+}
+.img{
+  display: block;          /* make image a block element */
+  margin-left: auto;       /* push it to center */
+  margin-right: auto
+}
+
+.figc{
+    text-align: center;
+     font-family: Arial, Helvetica, sans-serif;
+     font-size: x-small;
+    font-weight: 700;
+}
+
+.h3{
+     font-family: Arial, Helvetica, sans-serif;
+}
+
+.li{
+    padding-left: 20px;
+     font-family: Arial, Helvetica, sans-serif;
+     line-height: 25px;
+}
+
+.hr2{
+    height: 20px;
+    margin-top: 20px;
+}
+
+.pag2{
+    background-color: white;
+    margin-left:3px ;
+    margin-right: 3px;
+    border-radius: 7px;
+    margin-top: 20px;
+}
+
+.para5{
+    padding-bottom: 20px;
+    padding-left:13px ;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: x-small;
+    font-weight: 700;
+}
+
+.hrlast{
+    margin-top: 20px;
+}
+
+#foot{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    background-color: black;
+    box-sizing: content-box;
+    margin-top: 20px;
+    padding: 25px;
+    padding-bottom: 10px;
+    margin-bottom: 100px;
+    font-size: small;
+    
+}
